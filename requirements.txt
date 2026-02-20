@@ -1,0 +1,20 @@
+# LangChain v1 (latest stable)
+langchain==1.2.10
+langchain-chroma==1.1.0
+langchain-huggingface==1.2.0
+langchain-ollama==1.0.1
+
+# Back-end deps pulled in by LangChain integrations
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# Data — arXiv API (no manual download required)
+arxiv>=2.4.0
+nltk==3.8.1
+
+# UI / charts
+plotly==5.20.0
+
+# Utilities
+requests>=2.32.0
+tqdm==4.66.2

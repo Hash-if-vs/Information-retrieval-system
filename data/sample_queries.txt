@@ -1,0 +1,23 @@
+# Sample queries for the arXiv IR System demo
+# One query per line — use these to demonstrate the system
+
+transformer attention mechanism self-supervised learning
+graph neural networks node classification link prediction
+federated learning privacy preservation differential privacy
+object detection real-time video surveillance
+large language models instruction fine-tuning RLHF
+reinforcement learning reward shaping sparse rewards
+anomaly detection time series industrial IoT
+knowledge graph embedding relation prediction
+convolutional neural network image segmentation
+natural language processing named entity recognition
+generative adversarial network image synthesis
+BERT text classification sentiment analysis
+diffusion models image generation score matching
+contrastive learning representation self-supervised
+neural architecture search efficient deep learning
+explainable AI model interpretability feature attribution
+adversarial examples robustness deep neural networks
+quantum computing machine learning hybrid algorithms
+recommendation systems collaborative filtering
+speech recognition end-to-end acoustic model
