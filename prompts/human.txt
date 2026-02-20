@@ -1,0 +1,23 @@
+A user submitted this search query for an academic CS/ML paper database:
+
+Query: "{query}"
+
+Produce richer search variants to maximise semantic recall. Return ONLY the JSON object below — values must be plain text strings, never prefixed with labels like "Query:" or wrapped in extra quotes:
+{{
+  "core_concepts": ["specific CS/ML topic 1", "specific CS/ML topic 2", "specific CS/ML topic 3"],
+  "variations": [
+    "concise academic rephrasing using formal CS terminology",
+    "alternative phrasing focusing on the method or algorithm",
+    "phrasing emphasising the application domain or downstream task"
+  ],
+  "enhanced_queries": [
+    "expanded query with domain-specific technical terms, 12-20 words",
+    "query from a different methodological angle with related techniques, 12-20 words",
+    "query broadened to adjacent sub-fields or evaluation benchmarks, 12-20 words"
+  ]
+}}
+
+Rules (strictly follow):
+- core_concepts: 2-5 precise CS/ML subtopics or named techniques
+- variations: 3 short (under 10 words) academic rephrases — no generic words like "research", "study", "methods"
+- enhanced_queries: 3 distinct 12-20 word queries ready for vector search — plain text only, no punctuation besides spaces
